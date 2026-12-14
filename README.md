@@ -14,7 +14,8 @@ We build calm, user-respectful software with zero invasive tracking, clear desig
 ### Food Recall Checker** *(In Development)* — A PWA for scanning grocery barcodes and labels to check live food recall APIs, match batch numbers, and receive daily safety alerts.
 
 ### Native Pollinator Garden Planner** *(In Development)* — An ecoregion-aware backyard landscaping and native garden visualization web app with live camera capture, photo editing, and a regional plant database.
-* **Cozy Isometric 3D Co-Op Farming Game** *(In Development)* — An ultra-casual, cozy isometric 3D co-op farming and pet-care game built in Unity (URP) with a warm, hand-inked storybook aesthetic for mobile and tablet.
+
+### Cozy Isometric 3D Co-Op Farming Game** *(In Development)* — An ultra-casual, cozy isometric 3D co-op farming and pet-care game built in Unity (URP) with a warm, hand-inked storybook aesthetic for mobile and tablet.
 
 ### [Tab Session Saver](https://github.com/Lunatide-Studio/tab-session-saver) — v1.0.0
 **Category:** Cross-Browser Productivity Extension (Chrome, Opera, Firefox)  
