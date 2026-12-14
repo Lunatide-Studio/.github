@@ -8,7 +8,7 @@ We build calm, user-respectful software with zero invasive tracking, clear desig
 
 ### Our Projects
 
-### [Interval Log](https://github.com)** — A private, offline-first cycle, pelvic pain, and chronic symptom tracker encrypted on-device with PBKDF2 + AES-256-GCM.
+### [Interval Log](https://github.com)** — A private, offline-first cycle, pelvic pain, and chronic pain and symptom tracker encrypted on-device with PBKDF2 + AES-256-GCM.
   * [Download Latest Android APK](https://github.com/releases/latest/download/Interval-Log-latest.apk)
 
 ### Food Recall Checker** *(In Development)* — A PWA for scanning grocery barcodes and labels to check live food recall APIs, match batch numbers, and receive daily safety alerts.
