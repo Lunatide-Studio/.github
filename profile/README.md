@@ -7,7 +7,7 @@ Lunatide Studio is an independent software and game studio building privacy-resp
 ### Live
 
 * **[Tab Session Saver (v1.0.0)](https://github.com/Lunatide-Studio/tab-session-saver)** — A browser extension for **Chrome**, **Opera**, and **Firefox** that lets you save all the tabs open in your current window—whether active, pinned, ungrouped, or organized into tab groups—in one click[cite: 7, 9]. You can store sessions inside your browser's bookmarks (keeping tab groups as sub-folders when your browser supports them) or export them as a portable HTML bookmark file you can re-import across browsers, with local memory for your preferred session naming prefix and last-used folder[cite: 7, 12, 18].
-* **[Interval Log (v1.4.0)](https://github.com/Lunatide-Studio/interval_log)** — A private, offline-first symptom, pain, and cycle tracker built for people managing ongoing health patterns on Android and web[cite: 4]. Your entries stay encrypted locally on your device under the open-source MIT License, with an always-free core supported by optional Ko-fi tips and offline cosmetic Supporter Palettes[cite: 4].
+* **[Interval Log (v1.5.1)](https://github.com/Lunatide-Studio/interval_log) — A private, offline-first symptom, pain, and cycle tracker built for people managing ongoing health patterns on Android and web ([Releases](https://github.com/Lunatide-Studio/interval_log/releases)). Your entries stay encrypted locally on your device under the open-source MIT License, with an always-free core supported by optional Ko-fi tips and offline cosmetic Supporter Palettes[cite: 4, 5, 7]..
 
 ### In Development
 
